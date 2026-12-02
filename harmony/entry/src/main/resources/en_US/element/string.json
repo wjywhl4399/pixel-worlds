@@ -1,0 +1,8 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "Explore six interactive pixel-art scenes offline." },
+    { "name": "back_to_gallery", "value": "Back to gallery" },
+    { "name": "link_unavailable", "value": "Could not open the link in a browser." },
+    { "name": "load_error", "value": "This page could not load. Return to the gallery to try again." }
+  ]
+}

@@ -1,0 +1,13 @@
+.hvigor/
+.idea/
+oh_modules/
+build/
+entry/build/
+entry/src/main/resources/rawfile/pixelworlds/
+local.properties
+build-profile.local.json5
+*.p12
+*.p7b
+*.cer
+*.csr
+*.key

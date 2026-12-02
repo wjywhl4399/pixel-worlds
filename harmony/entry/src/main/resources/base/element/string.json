@@ -1,0 +1,8 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "离线体验六个像素动画场景。" },
+    { "name": "back_to_gallery", "value": "返回展厅" },
+    { "name": "link_unavailable", "value": "无法在浏览器中打开链接。" },
+    { "name": "load_error", "value": "此页面未能加载，请返回展厅重试。" }
+  ]
+}
